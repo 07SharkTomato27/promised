@@ -1,0 +1,85 @@
+{
+    "battle.sans.dialog.box.turn0" : "＊ そうていがいの　じたいだ。",
+    "battle.sans.dialog.box.turn1" : "＊ ふぶきが　はげしさを　ました。",
+    "battle.sans.dialog.box.turn2" : "＊ それでも、^1　あなたは　こうかい& 　していない。",
+    "battle.sans.dialog.box.turn3" : "＊ サンズは　いきを　きらしている。",
+    "battle.sans.dialog.box.turn4" : "＊ サンズは　あなたを　みのがしている。",
+
+
+    "battle.sans.enemyspeech.intro1" : "<spd 0.042>おっと…　わすれてた<wait 0.5>&オイラは　サンズ ^1&スケルトンさ<pause><clear><sanshead LookLeft>これに　かんして&むすうの　ジョークが&おもいつくが…<pause><clear><sanshead ClosedEyes>あいにく　オマエに&ユーモアの　センスは&なさそうだ<pause><clear><sanshead LookLeft>オレの　ジョークを&ごみばこ　いきに　するのは&いいせんたく　じゃ　ないが…<pause><clear><sanshead NoEyes><func StopTone>それは　まさしくいま&オレが　オマエに&することでも　ある",
+    "battle.sans.enemyspeech.intro2" : "Serious&Intro&Text.",
+    "battle.sans.enemyspeech.introend" : "Intro End Text.",
+    "battle.sans.enemyspeech.turn.1" : "<sanshead HalfEyes>おーっと…^1　オマエ&どうやら　ほんとうに&オレを　ころすき　らしいな？<pause><clear><sanshead Tired1><sanstorso hand>ハハ… ^1&だいじょうぶさ　^1すでに&よそうしてた　ことだ",
+    "battle.sans.enemyspeech.turn.2" : "<sanshead ClosedEyes>しってのとおり^1　オレは&ただ　トモダチの　ようすを&みにきた　だけなんだ<pause><clear><sanshead NoEyes>ざんねんな　ことに^1&オレは　その　とびらの&うしろで　おきた　さつりくを&みてさ",
+    "battle.sans.enemyspeech.turn.2.ex" : "<sanshead LookLeft>ヘヘ…^1&あおくなったな？<pause><clear><sanshead Wink><sanstorso Shrug>ああ^1　オマエの　ソウルは&もう　じゅうりょくには&さからえないぜ<pause><clear><sanshead Tired1><sanstorso Default>あと^1　あおいホネの&うえでは　うごかないほうが&いいと　いっておこう<pause><clear><sanshead NoEyes>いたいかも　しれない&からな…",
+ 
+    "battle.sans.enemyspeech.turn.3" : "<sanshead LookLeft>オレが　かわした　やくそくが&なんだったのか　^1&きになるんだろ？<pause><clear><sanshead ClosedEyes>オマエが　ころした　ヤツが&ここにきた　ニンゲンを&まもってほしいと　オレに&たのんだんだ<pause><clear><sanshead Tired2>だけど　それで　オマエの&ような　ヤツが　くるなんて&だれが　そうぞう&できたんだ？<pause><clear><sanshead Tired3>だから　やくそくは&キライなんだ",
+    "battle.sans.enemyspeech.turn.4" : "<sanshead ClosedEyes2>オマエは　オレが&おそれていた　とおりの&ことを　してくれたよ<pause><clear><sanshead NoEyes>かのじょと　とびらの&むこうにいた　モンスターを&みなごろしに　した…<pause><clear><sanshead Wink><textspacing 0>つかった　ナイフを　オレに&みせるのは　あてつけか…?<pause><clear><sanshead Tired1><sanstorso Shrug>だけど　かなしいことに^1&これが　げんじつだぜ",
+    "battle.sans.enemyspeech.turn.5" : "<sanshead NoEyes>ここを　とおしたら&オマエは　さらに&ぎせいしゃを　ふやすことに&なる<pause><clear><textspacing 0><sanshead ClosedEyes>もう　いっぽでも　さきに&すすむことは　ゆるさない…<pause><clear><sanshead NoEyes>オマエが　ここで&あきらめない　かぎり^1&サイアクの　けっかを&ひきおこすことに　なるぜ",
+    "battle.sans.enemyspeech.turn.6" : "<sanshead Tired1>だれも　くるしむ&ひつようは　ない<pause><clear><sanshead Laugh>オレに　できるのは&オマエが　それを&ふりまわすのを　とめること&くらいだ<pause><clear><sanshead ClosedEyes>そして　しんじてくれ^1&オレは　ものごとを&むずかしくするのは&すきじゃない",
+    "battle.sans.enemyspeech.turn.7" : "<sanshead ClosedEyes>しょうじきな　ところ^1&なんで　かのじょが　オマエの&ことを　しんじていたかは&わからない<pause><clear><sanshead Tired2>さいしょの　ぎせいが　でた&じてんで　オマエの　ことを&うたがう　べきだった<pause><clear><sanshead LookLeft>だけど　まぁ…<pause><clear><sanshead ClosedEyes>オマエの　おこないを&かのじょが　もう&みることが　ないのは&いいこと　なのかもな<pause><clear><sanshead NoEyes>かのじょの　こころに&そんな　おもにを&せおわせる　なんて&できないだろ?",
+    "battle.sans.enemyspeech.turn.8" : "<sanshead Wink><sanstorso Shrug>いみのない　しょうりに&そこまで　こだわるき　なら&やってみろよ　^1なぁ…<pause><clear><sanshead Tired1><sanstorso Default>だれも　オマエに&ふれさせない…<pause><clear><sanshead LookLeft>…たとえ　オレの&たいだが　それを&さまたげようと　してもだ",
+    "battle.sans.enemyspeech.turn.9" : "<sanshead ClosedEyes>そんで…^1　わかるか?<pause><clear><sanshead Tired1>これは　すべて　オマエが&ひきおこした　こと&だってさ…<pause><clear><sanshead ClosedEyes>もしも　じかくが&ないのなら…^1&<sanshead NoEyes>いいかげんに　しろ。",
+    "battle.sans.enemyspeech.turn.10" : "<sanshead ClosedEyes>とは　いったものの^1&そろそろ　おわりに&しよう<pause><clear><sanshead NoEyes>オレには　まだ&やらなきゃ　ならんことが&やまづみでな…",
+    "battle.sans.enemyspeech.post.turn.10" : "<spd 0.046>…<pause><clear>オレには　できない…<pause><clear><sanshead Tired3>たとえ　ふかのうな&やくそくを　せおっていても…<pause><clear><sanshead ClosedEyes2>オマエは　なにが&あっても　もどってくる…<pause><clear>…<pause><clear><sanshead Tired3>もういちど　チャンスを&やる<pause><clear><sanshead Tired2>オマエが　ほんとうに&ここから　でたいと&おもっているのは&わかっている…<pause><clear><sanshead Tired3>つまり^1　たにんを&きづつけることは&サイコウの　けっかには&つながらないって　ことだ<pause><clear><sanshead ClosedEyes2>オレと　どうように&そのことを　りかい&してほしい",
+    "battle.sans.enemyspeech.post.turn.10.2" : "<spd 0.046>さあ　こいよ…^1&ただしい　せんたくを&するんだ<pause><clear><sanshead LookLeft>オレを　みのがしてくれたら…^1&ハッピーエンドへの&ヒントを　やろう<pause><clear><sanshead HalfEyes>こんなことを　しなくてもな<pause><clear><sanshead Normal>えらぶのは　オマエだぜ",
+    "battle.sans.enemyspeech.turn.11" : "…ま^1　いちおう&いってみただけだ<pause><clear>けっきょく^1　オマエは&りゆうもなく　これを&やっているだけだ<pause><clear><textspacing 0>さぁ　こいよ…<pause><clear>しあわせに　なるために&こんなことを　するひつようは&ないが…<pause><clear>それを　りかい&してくれないのは&ざんねんだな",
+    "battle.sans.enemyspeech.turn.11.2" : "<sanshead LookLeft>あー…^1　パピルスだ",
+    "battle.sans.enemyspeech.turn.11.3" : "<sanshead Tired1>まあ^1　こんなにはやく&おわらせる　つもりでは&なかったんだが…^1&あいにく　いそがしくてな<pause><clear><sanshead ClosedEyes>オレたちの　はなしは&まだ^1　おわってないぜ…<pause><clear>そして^1　おたがいに&なっとく　するまで&おわらないだろうな<pause><clear><sanshead NoEyes>じゃあな。",
+    "battle.sans.enemyspeech.turn.11.4" : "うん?<pause><clear><papyrus Oh>おっと^1　きづかなかったぞ!<pause><clear><papyrus Yes>オレさまは　しょうらいの&ロイヤルガードの&いだいなる&パピルスさまだ!<pause><clear><papyrus LookLeft>いまは　ちょうど&きょうだいの　サンズを&さがしてた　ところ&なんだ<pause><clear><papyrus Hmm>ヤツは　ここで&じゅうような　しごとを&すると　いっていたけど…<pause><clear><func FunnyPapyrus>だけど　みてのとおり^1&ここに　サンズは&いない…<pause><clear><func FunnyPapyrusEnd><papyrus Bro>あの　くされスケルトンめ^1&また　ベッドで&ねているに　ちがいない!!<pause><clear><papyrus LookLeft>…<pause><clear><papyrus Oh>とにかく!<pause><clear><papyrus Yes>もし　ニンゲンを&みつけたら^1　すぐ&オレさまに&れんらくしてねッ!<pause><clear><papyrus HalfEyes>オレさまは　きっすいの&ニンゲンハンター&なのだからな!<pause><clear><papyrus Hmm>(まだ　いちども&つかまえたこと&ないけど)<pause><clear><papyrus Oh>だから　オレさまの&でんわばんごうを&おしえておこう!",
+    "battle.sans.enemyspeech.turn.11.5" : "＊ パピルスの　でんわばんごうを&　 てにいれた。",
+    "battle.sans.enemyspeech.turn.11.6" : "<papyrus Rage>ありがとう!^1&また　どこかで&あおう!<pause><clear><papyrus Crazy>ニャハハハハハ!!",
+    "battle.sans.enemyspeech.spared" : "<sanshead ClosedEyes>…<pause><clear><sanshead HalfEyes>ほんとうに　オレの&はなしを　きくきに&なったのか?<pause><clear><sanshead LookLeft>ああ…^1　オマエなら&わかってくれると&おもってたよ…<pause><clear><sanshead ClosedEyes>さあ^1　これから&いうことに　しっかりと&みみを　かたむけるんだ<pause><clear>じぶんの　こうどうを&もういちど　みなおして…<pause><clear><sanshead NoEyes><font 3><pos 0 2><spd 0.08><voice>この　せかい　から&でていけ。",
+
+
+    "text.asterisk" : "＊",
+
+
+    "battle.dialog.act.check" : "＊ ぶんせき",
+    "battle.dialog.act.insult" : "＊ ちょうはつ",
+    "battle.dialog.act.pun" : "＊ ダジャレ",
+    "battle.dialog.act.talk" : "＊ こうしょう",
+
+    "battle.dialog.mercy.spare" : "＊ みのがす",
+    "battle.dialog.mercy.flee" : "* Flee",
+
+    "battle.dialog.act.check.template" : "＊ % - % ATK % DEF&",
+
+    "battle.sans.dialog.act.check.phase1" : "＊ もっとも　ラクな　てき。^1&＊ １ダメージしか　あたえられない。",
+    "battle.sans.dialog.act.check.phase2" : "{battle.sans.dialog.act.check.phase1}<pause><clear>＊ いずれは　あたるはずだ。^1&＊ こうげきを　つづけろ。",
+
+    "battle.sans.dialog.act.insult" : "＊ あなたはサンズに　「なにが& 　あっても　やめない」とつたえた。<pause><clear>＊ サンズは　いぜんにもまして& 　わらっている。",
+    "battle.sans.dialog.act.pun" : "＊ あなたはサンズに　スケルトンに& 　かんする　ダジャレをいった。<wait 0.5>&＊ サンズは　わらわなかった。",
+    "battle.sans.dialog.act.talk" : "＊ あなたはサンズに　じぶんの& 　してきたことを　せつめい& 　しようとした。<pause><clear>＊ サンズは　あなたの　はなしを& 　ききたくないようだ。",
+    
+
+    "item.default.use.ateheal" : "＊ %を　たべた。",
+    "item.bandage.use.ateheal" : "＊ %を　まいた。",
+    "item.cider.use.ateheal" : "＊ %を　のんだ。",
+
+    "item.default.use.hpheal" : "＊ %HP　かいふくした！",
+    "item.default.use.hpmax" : "＊ HPが　まんたんになった！",
+
+    "item.pie.lname" : "パイ",
+    "item.pie.sname" : "パイ",
+    "item.pie.use" : "{item.default.use.ateheal %}",
+
+    "item.noodles.lname" : "スパイダードーナツ",
+    "item.noodles.sname" : "ドーナツ",
+    "item.noodles.use" : "{item.default.use.ateheal %}",
+
+    "item.steak.lname" : "ほうたい",
+    "item.steak.sname" : "ほうたい",
+    "item.steak.use" : "{item.bandage.use.ateheal %}^1&＊ すこし　ベタベタしている…",
+
+    "item.lhero.lname" : "スパイダーサイダー",
+    "item.lhero.sname" : "サイダー",
+    "item.lhero.use" : "{item.cider.use.ateheal %}",
+
+    "item.snowpiece.lname" : "ぼうきれ",
+    "item.snowpiece.sname" : "ぼうきれ",
+    "item.snowpiece.use" : "＊ なにかが　つよくなった。",
+
+
+    "gameover.text" : "<spd 0.075><textspacing 3>まだ　あきらめるとき&ではない…<pause><clear>ケツを&いだきつづけるんだ…"
+}

@@ -1,0 +1,85 @@
+{
+    "battle.sans.dialog.box.turn0" : "* You weren't expecting this.",
+    "battle.sans.dialog.box.turn1" : "* The blizzard gets more intense.",
+    "battle.sans.dialog.box.turn2" : "* Despite this,^1 you do not& 　feel regretful.",
+    "battle.sans.dialog.box.turn3" : "* Sans is out of breath.",
+    "battle.sans.dialog.box.turn4" : "* Sans is sparing you.",
+
+
+    "battle.sans.enemyspeech.intro1" : "<spd 0.042>i forgot to&introduce myself.<wait 0.5>&i'm sans the&skeleton.<pause><clear><sanshead LookLeft>i could make 1001&jokes now...<pause><clear><sanshead ClosedEyes>but it doesn't look&like you have a&sense of humor.<pause><clear><sanshead LookLeft>it wouldn't be cool&to throw my jokes&in the trash...<pause><clear><sanshead NoEyes><func StopTone>although that's&exactly what i'm&going to do to you.",
+    "battle.sans.enemyspeech.intro2" : "Serious&Intro&Text.",
+    "battle.sans.enemyspeech.introend" : "Intro End Text.",
+    "battle.sans.enemyspeech.turn.1" : "<sanshead HalfEyes>whoa, ^1you really&want me dead, ^1&don't ya?<pause><clear><sanshead Tired1><sanstorso hand>heh, ^1don't be&surprised, ^1i&already expected&this.",
+    "battle.sans.enemyspeech.turn.2" : "<sanshead ClosedEyes>you know,^1 i&was only here to&check on a friend&of mine.<pause><clear><sanshead NoEyes>unfortunately for&me,^1 i think i&witnessed a massacre&behind that door.",
+    "battle.sans.enemyspeech.turn.2.ex" : "<sanshead LookLeft>heh,^1 you're blue&now.<pause><clear><sanshead Wink><sanstorso Shrug>yep,^1 now gravity&affects your soul.^1&no more flying.<pause><clear><sanshead Tired1><sanstorso Default>i also don't&recommend you&moving on blue&bones.<pause><clear><sanshead NoEyes>that might hurt&you.",
+ 
+    "battle.sans.enemyspeech.turn.3" : "<sanshead LookLeft>you may be&wondering what my&promise was,^1 right?<pause><clear><sanshead ClosedEyes>the lady you killed&asked me to protect&the next human who&would come here.<pause><clear><sanshead Tired2>and who knew&you'd come fair?<pause><clear><sanshead Tired3>that's why i&hate life&circumstances.",
+    "battle.sans.enemyspeech.turn.4" : "<sanshead ClosedEyes2>you did just&what i feared.<pause><clear><sanshead NoEyes><textspacing -1>you killed her and&all of the civilization&that inhabited behind&that door...<pause><clear><sanshead Wink><textspacing 0>that's the rudest&way to show&someone a knife,^1&hm?<pause><clear><sanshead Tired1><sanstorso Shrug>you'd have to&recognize that it's&true.",
+    "battle.sans.enemyspeech.turn.5" : "<textspacing -1><sanshead NoEyes>you're not just&dangerous,^1 you'll cause&even more trouble if&you get past me.<pause><clear><textspacing 0><sanshead ClosedEyes>i can't allow you&to go another&step further.<pause><clear><sanshead NoEyes>unless you give up,^1&there will be&serious consequences.",
+    "battle.sans.enemyspeech.turn.6" : "<sanshead Tired1>no one deserves&to suffer.<pause><clear><sanshead Laugh>the least i can do&is to make you&stop swinging that&thing around.<pause><clear><sanshead ClosedEyes>and believe me,^1 i&don't like doing&things the hard&way.",
+    "battle.sans.enemyspeech.turn.7" : "<sanshead ClosedEyes>i don't know&why that lady&trusted you.<pause><clear><sanshead Tired2>she should have&suspected you right&after you killed&the first victim.<pause><clear><sanshead LookLeft>but hey...<pause><clear><sanshead ClosedEyes>it's good that&she didn't witness&your actions.<pause><clear><sanshead NoEyes>she doesn't deserve&to have such a&huge weight on her&heart.",
+    "battle.sans.enemyspeech.turn.8" : "<sanshead Wink><sanstorso Shrug>if you want to&insist so much on&an empty victory,^1&keep trying, ^1buddy...<pause><clear><sanshead Tired1><sanstorso Default>i won't let you&touch anyone.<pause><clear><sanshead LookLeft>...even if my&laziness prevents&me from making&an effort.",
+    "battle.sans.enemyspeech.turn.9" : "<sanshead ClosedEyes>and you know&what?<pause><clear><sanshead Tired1>this whole ordeal&was caused by&you.<pause><clear><sanshead NoEyes>get a life.",
+    "battle.sans.enemyspeech.turn.10" : "<sanshead ClosedEyes>and having said&that, ^1let's just&end it.<pause><clear><sanshead NoEyes>i've got more&to do, ^1kiddo.",
+    "battle.sans.enemyspeech.post.turn.10" : "<spd 0.046>...<pause><clear>i can't do it...<pause><clear><sanshead Tired3>even though i'm&carrying an&impossible promise&to keep...<pause><clear><sanshead ClosedEyes2>you'll still come&back no matter&what.<pause><clear>...<pause><clear><sanshead Tired3><i'll give you&another chance,^1&human.<pause><clear><sanshead Tired2>i know you crave to&get out of this&place,^1 you really&show determination.<pause><clear><sanshead Tired3>the thing is, ^1you&won't get the best&results by hurting&others.<pause><clear><sanshead ClosedEyes2>i hope you&understand that&as much as i do.",
+    "battle.sans.enemyspeech.post.turn.10.2" : "<spd 0.046>come on, ^1kid.^1&do the right thing.<pause><clear><sanshead LookLeft>spare me,^1 and i'll&give you the best&tip to get the best&ending...<pause><clear><sanshead HalfEyes>without having to&follow this path.<pause><clear><sanshead Normal>the choice is&yours.",
+    "battle.sans.enemyspeech.turn.11" : "heh, ^1it was&worth a try.<pause><clear><textspacing -2>after all, ^1it seem that&you want to continue&without gaining anything&useful in return.<pause><clear><textspacing 0>come on kid...<pause><clear>i'd say you can&be happy without&doing such a&thing...<pause><clear>but it's too bad&you don't even&care.",
+    "battle.sans.enemyspeech.turn.11.2" : "<sanshead LookLeft>oh, ^1it's papyrus...",
+    "battle.sans.enemyspeech.turn.11.3" : "<sanshead Tired1>well, ^1i didn't want&end our meeting&so soon, ^1but i&have work to do.<pause><clear><sanshead ClosedEyes>our conversation&is not over...<pause><clear>...and it won't end&if there's no&consensus.<pause><clear><sanshead NoEyes>see ya.",
+    "battle.sans.enemyspeech.turn.11.4" : "HM?<pause><clear><papyrus Oh>OH HELLO, ^1LITTLE&FRIEND!<pause><clear><papyrus Yes>I AM THE GREAT&PAPYRUS, ^1FUTURE&ROYAL GUARDSMAN!<pause><clear><papyrus LookLeft>I AM CURRENTLY&LOOKING FOR MY&BROTHER, ^1SANS.<pause><clear><papyrus Hmm>HE SAID HE&WOULD DEAL WITH&SOMETHING&IMPORTANT HERE.<pause><clear><func FunnyPapyrus>I ARRIVED TO&CHECK THE AREA, ^1&BUT AS I CAN SEE&HE'S NOT HERE.<pause><clear><func FunnyPapyrusEnd><papyrus Bro>THAT LAZYBONES&MUST BE&SEEPING ON HIS&BED AGAIN!!!<pause><clear><papyrus LookLeft>...<pause><clear><papyrus Oh>BY THE WAY!<pause><clear><papyrus Yes>IF YOU FIND&ANY HUMANS, ^1&PLEASE CONTACT&ME IMMEDIATELY!<pause><clear><papyrus HalfEyes>I'LL HAVE YOU KNOW&I AM THE BEST AT&CAPTURING HUMANS&IN THIS AREA!<pause><clear><papyrus Hmm>(EVEN IF I'VE&NEVER ACTUALLY&CAPTURED ONE.)<pause><clear><papyrus Oh>IN THE MEANTIME,^1&I'LL GIVE YOU&MY PHONE NUMBER!",
+    "battle.sans.enemyspeech.turn.11.5" : "* Papyrus gave you his phone& 　number.",
+    "battle.sans.enemyspeech.turn.11.6" : "<papyrus Rage>THANKS YOU&FRIEND!^1 I HOPE&TO SEE YOU SOON!<pause><clear><papyrus Crazy>NYEH HEH HEH!!!",
+    "battle.sans.enemyspeech.spared" : "<sanshead ClosedEyes>...<pause><clear><sanshead HalfEyes>you really want&to listen to what&i have to say?<pause><clear><sanshead LookLeft>i knew you'd&understand my&message.<pause><clear><sanshead ClosedEyes>now,^1 pay attention&to what i'm going&to talk about,^1&it's foolproof.<pause><clear>rethink about&your actions,^1&and...<pause><clear><sanshead NoEyes><font 3><pos 0 -5><spd 0.06><voice>Get out of&this world.",
+
+
+    "text.asterisk" : "*",
+
+
+    "battle.dialog.act.check" : "* Check",
+    "battle.dialog.act.insult" : "* Insult",
+    "battle.dialog.act.pun" : "* Pun",
+    "battle.dialog.act.talk" : "* Talk",
+
+    "battle.dialog.mercy.spare" : "* Spare",
+    "battle.dialog.mercy.flee" : "* Flee",
+
+    "battle.dialog.act.check.template" : "* % % ATK % DEF&",
+
+    "battle.sans.dialog.act.check.phase1" : "* The easiest enemy.^1&* Can only deal 1 damage.",
+    "battle.sans.dialog.act.check.phase2" : "{battle.sans.dialog.act.check.phase1}<pause><clear>* Can't keep dodging forever.^1&* Keep attacking.",
+
+    "battle.sans.dialog.act.insult" : "* You told Sans that you will& 　keep progressing no matter what& 　he does.<pause><clear>* His smile gets bigger.",
+    "battle.sans.dialog.act.pun" : "* You told Sans a pun about& 　skeletons.<wait 0.5>&* Sans didn't laugh.",
+    "battle.sans.dialog.act.talk" : "* You try to explain your& 　actions to Sans.<pause><clear>* Looks like he doesn't want to&　 hear you.",
+    
+
+    "item.default.use.ateheal" : "* You ate the %.",
+    "item.bandage.use.ateheal" : "* You re-applied the %.",
+    "item.cider.use.ateheal" : "* You drunk the %.",
+
+    "item.default.use.hpheal" : "* You recovered % HP!",
+    "item.default.use.hpmax" : "* Your HP was maxed out.",
+
+    "item.pie.lname" : "Butterscotch　Pie",
+    "item.pie.sname" : "Pie",
+    "item.pie.use" : "{item.default.use.ateheal %}",
+
+    "item.noodles.lname" : "Spider　Donut",
+    "item.noodles.sname" : "SpidrDont",
+    "item.noodles.use" : "{item.default.use.ateheal %}",
+
+    "item.steak.lname" : "Bandage",
+    "item.steak.sname" : "Bandage",
+    "item.steak.use" : "{item.bandage.use.ateheal %}^1&* Still kind of gooey...",
+
+    "item.lhero.lname" : "Spider　Cider",
+    "item.lhero.sname" : "SpidrCidr",
+    "item.lhero.use" : "{item.cider.use.ateheal %}",
+
+    "item.snowpiece.lname" : "Stick",
+    "item.snowpiece.sname" : "Stick",
+    "item.snowpiece.use" : "* You gained...^1 something.",
+
+
+    "gameover.text" : "<spd 0.075><textspacing 3>You cannot give&up just yet...<pause><clear>Stay determined..."
+}
